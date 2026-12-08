@@ -27,6 +27,10 @@ A comparison demonstrating how structured prompts produce more relevant and spec
 
 A collection of 10 reusable prompt templates designed for different business and professional purposes.
 
+### Quest 3 – Brand Voice Prompt: KitKat
+
+An analysis of KitKat's brand voice, including a reusable prompt, five test outputs, and comparisons with the brand's communication style.
+
 ## Internship Organization
 
 **Organization:** [@Nexlevr](https://github.com/Nexlevr)  
