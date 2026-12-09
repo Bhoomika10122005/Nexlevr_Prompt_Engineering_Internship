@@ -30,3 +30,9 @@ Each workflow contains three prompt versions with a changelog documenting improv
 ## Learning Outcome
 
 Gained practical experience in prompt versioning, structured prompt development, reusable marketing workflows and changelog documentation.
+
+## Internship Organization
+Organization: @Nexlevr
+Website: https://www.nexlevr.app
+
+Thank you, Nexlevr, for this learning opportunity!
