@@ -1,9 +1,12 @@
-# Nexlevr Prompt Engineering Internship – Level 2 (Intermediate)
+# Nexlevr Prompt Engineering Internship
+## Level 2 – Intermediate
 
 **Intern:** Bhoomika Tambe  
 **Domain:** Prompt Engineering  
 **Track:** Level 2 – Intermediate  
 **Internship Period:** December 2026
+
+---
 
 ## About This Level
 
@@ -25,6 +28,9 @@ Each workflow contains three prompt versions with a changelog documenting improv
 
 **Tools Used:** Python, JSON and Prompt Engineering.
 
-## Learning Outcome
+## Learning Outcomes
 
-Gained practical experience in prompt versioning, structured prompt development, reusable marketing workflows and changelog documentation.
+- Created reusable marketing prompts.
+- Practised prompt versioning and structured prompt development.
+- Documented improvements through changelogs.
+- Used Python and JSON to organize and demonstrate the prompt library.
