@@ -32,7 +32,7 @@ Each workflow contains three prompt versions with a changelog documenting improv
 Gained practical experience in prompt versioning, structured prompt development, reusable marketing workflows and changelog documentation.
 
 ## Internship Organization
-Organization: @Nexlevr
+Organization: [@Nexlevr]
 
 Website: https://www.nexlevr.app
 
