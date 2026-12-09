@@ -1,0 +1,168 @@
+{
+  "project_title": "KitKat Versioned Marketing Prompt Library",
+  "brand": "KitKat",
+  "description": "A versioned library of prompts for five marketing workflows, with three versions and a changelog for each workflow.",
+  "source_note": "Prompt text and changelog entries are transcribed from the user's final TXT file.",
+  "workflows": [
+    {
+      "workflow_number": 1,
+      "workflow_name": "Content Calendar Generator",
+      "versions": [
+        {
+          "version": "v1.0",
+          "prompt": "Create a 7-day Instagram content calendar for KitKat.\nInclude one post idea for each day of the week.\nFor each post, provide:\n1. Day\n2. Content topic\n3. Caption idea\nMake the content relevant to KitKat products and its audience."
+        },
+        {
+          "version": "v1.1",
+          "prompt": "Create a 7-day Instagram content calendar for KitKat.\nBrand voice : playful, witty, friendly, casual, humorous.\nLanguage: simple, conversational\nUse suitable emojis and 4-5 hashtags.\nTarget audience: college students, young adults and working professionals aged 18–35.\nDon't over exaggerate the product details, Don't copy existing taglines, create an original content.\nInclude one post idea for each day of the week.\nFor each post, provide:\n1. Day\n2. Content topic\n3. Content types\n4. Caption idea\nMake the content relevant to KitKat products and its audience."
+        },
+        {
+          "version": "v1.2",
+          "prompt": "Create a 7-day Instagram content calendar for KitKat.\nGive unique post ideas and captions for each day.\nBrand voice : playful, witty, friendly, casual, humorous.\nLanguage: simple, conversational\nUse suitable emojis and 4-5 hashtags.\nTarget audience: college students, young adults and working professionals aged 18–35.\nDon't over exaggerate the product details, Don't copy existing taglines, create an original content.\nInclude one post idea for each day of the week.\nInclude a relevant call to action: DM/ Visit our website\nFor each post, provide:\n1. Day\n2. Content topic\n3. Content types\n4. Caption idea\nMake the content relevant to KitKat products and its audience.\nOutput format:\nGive the result in a table with these columns:\n1. Day\n2. Content Topic\n3. Post Idea\n4. Caption\n5. Suggested Content Type\n6. Hashtags\nQuality check:\nBefore providing the final calendar, check that:\nEach post has a different idea.\nThe KitKat-inspired brand voice is consistent.\nCaptions are clear, catchy and relevant.\nAll requested output fields are included."
+        }
+      ],
+      "changelog": [
+        {
+          "version": "v1.0",
+          "improvement": "Created a basic 7-day content calendar prompt."
+        },
+        {
+          "version": "v1.1",
+          "improvement": "Added target audience, brand voice, language, content variety, emojis and hashtags."
+        },
+        {
+          "version": "v1.2",
+          "improvement": "Added structured table output, quality checks, unique post & caption requirements and CTA instructions."
+        }
+      ]
+    },
+    {
+      "workflow_number": 2,
+      "workflow_name": "Ad Copy Variations Generator",
+      "versions": [
+        {
+          "version": "v2.0",
+          "prompt": "Create 5 advertising copy variations for KitKat chocolate.\nEach variation should include:\n1. Headline\n2. Short advertising message\n3. Call to action\nMake the advertisements attractive and relevant to KitKat products."
+        },
+        {
+          "version": "v2.1",
+          "prompt": "Create 5 advertising copy variations for KitKat chocolate.\nBrand voice : playful, witty, friendly, casual, humorous.\nLanguage: simple, conversational, short, catchy.\nUse suitable emojis and 4-5 hashtags.\nAdd 4-5 different concepts.\nTarget audience: college students, young adults and working professionals aged 18–35.\ncall to action: DM/ Shop now\nDon't over exaggerate the product details.\nDon't copy existing taglines, slogans and advertisements of KitKat. create an original content.\nEach variation should include:\n1. Headline\n2. Short advertising message\n3. Call to action\n4. Use different concepts for each one\nMake the advertisements attractive and relevant to KitKat products."
+        },
+        {
+          "version": "v2.2",
+          "prompt": "Create 5 advertising copy variations for KitKat chocolate.\nBrand voice : playful, witty, friendly, casual, humorous.\nLanguage: simple, conversational, short, catchy.\nUse suitable emojis and 4-5 hashtags.\nAdd 4-5 different concepts.\nTarget audience: college students, young adults and working professionals aged 18–35.\ncall to action: DM/ Shop now\nDon't over exaggerate the product details.\nDon't copy existing taglines, slogans and advertisements of KitKat. create an original content.\nEach variation should include:\n1. Headline\n2. Short advertising message\n3. Call to action\n4. Use different concepts for each one\nMake the advertisements attractive and relevant to KitKat products.\nOutput format:\nGive the result in a table with these columns:\n1. Variation Number\n2. Headline\n3. Advertising Message\n4. Call to Action\nQuality check:\nBefore presenting the final result, verify that:\nThe KitKat-inspired brand voice is consistent.\nCaptions are clear, catchy and relevant.\nAdvertisement message are not repetitive.\nAdd suitable call to action for every concept\nAll requested output fields are included"
+        }
+      ],
+      "changelog": [
+        {
+          "version": "v2.0",
+          "improvement": "Basic prompt requesting five advertising copies."
+        },
+        {
+          "version": "v2.1",
+          "improvement": "Added target audience, brand voice, five distinct concepts and originality requirements."
+        },
+        {
+          "version": "v2.2",
+          "improvement": "Added structured table output and quality checks."
+        }
+      ]
+    },
+    {
+      "workflow_number": 3,
+      "workflow_name": "Email Newsletter Generator",
+      "versions": [
+        {
+          "version": "v3.0",
+          "prompt": "Write an email newsletter for KitKat chocolate.\nThe newsletter should introduce KitKat products and encourage customers to enjoy a break.\nInclude:\n1. Email subject\n2. Greeting\n3. Main message\n4. Closing message\n5. Call to action\nKeep the email simple, friendly and engaging."
+        },
+        {
+          "version": "v3.1",
+          "prompt": "Write an email newsletter for KitKat chocolate.\nThe newsletter should introduce KitKat products and encourage customers to enjoy a break.\nBrand voice: Friendly, Simple English language.\nPurpose: Brand awareness and promotion.\nTarget audience: college students, young adults and working professionals aged 18–35.\nContent Length: Medium\nStart with a friendly greeting.\nWrite an engaging introduction.\nInclude a main message related to enjoying a break with KitKat.\nHighlight KitKat products naturally.\nEnd with a friendly closing and a clear call to action.\nDon't copy existing taglines, slogans of KitKat.\nInclude:\n1. Email subject\n2. Greeting\n3. Main message\n4. Closing message\n5. Call to action\nKeep the email simple, friendly and engaging."
+        },
+        {
+          "version": "v3.2",
+          "prompt": "Write an email newsletter for KitKat chocolate.\nThe newsletter should introduce KitKat products and encourage customers to enjoy a break.\nPurpose: Brand awareness and promotion.\nBrand voice: Friendly, Simple English language.\nTarget audience: college students, young adults and working professionals aged 18–35.\nContent Length: Medium\nStart with a friendly greeting.\nWrite an engaging introduction.\nInclude a main message related to enjoying a break with KitKat.\nHighlight KitKat products naturally.\nEnd with a friendly closing and a clear call to action.\nInclude:\n1. Email subject: 2-3 subject lines\n2. Greeting\n3. Main message\n4. Call to action \n5. Closing message\nOutput format:\n1. Email subject: 2-3 subject lines\n2. Suitable Greeting\n3. Main message Emphasis on product details \n4. Call to action \n5. Closing message\nDon't copy existing taglines, slogans of KitKat. Create an original content.\nKeep the email simple, friendly and engaging.\nQuality Check\nIs the subject line engaging?\nIs the newsletter easy to read?\nIs the brand voice consistent?\nIs the call to action clear?\nIs the content original?"
+        }
+      ],
+      "changelog": [
+        {
+          "version": "v3.0",
+          "improvement": "Basic email newsletter structure."
+        },
+        {
+          "version": "v3.1",
+          "improvement": "Added audience, brand voice, content length and newsletter purpose."
+        },
+        {
+          "version": "v3.2",
+          "improvement": "Added subject-line options, product highlight, structured output and quality checks."
+        }
+      ]
+    },
+    {
+      "workflow_number": 4,
+      "workflow_name": "SEO Blog Outline Generator",
+      "versions": [
+        {
+          "version": "v4.0",
+          "prompt": "Create an SEO-friendly blog outline for KitKat.\nChoose a topic related to KitKat chocolate and break-time moments.\nInclude:\n1. Blog title\n2. Introduction\n3. Main headings\n4. Subheadings\n5. Conclusion\nMake the outline simple, informative and relevant to KitKat products."
+        },
+        {
+          "version": "v4.1",
+          "prompt": "Create an SEO-friendly blog outline for KitKat.\nChoose a topic related to KitKat chocolate and break-time moments.\nPurpose: To create an informative blog and to connect with relatable break time moments.\nBrand voice: Friendly, Simple English language, Relatable.\nContent length: medium\nTarget audience: college students, young adults and working professionals aged 18–35.\nCreate clear and relevant headings and subheadings.\nFocus on the primary keyword: chocolate break-time snacks.\nInclude relevant secondary keywords such as KitKat chocolate, chocolate snacks and break-time treats.\nInclude:\n1. Blog title\n2. Introduction\n3. Main headings\n4. Subheadings\n5. Conclusion\nMake the outline simple, informative and relevant to KitKat products."
+        },
+        {
+          "version": "v4.2",
+          "prompt": "Create an SEO-friendly blog outline for KitKat.\nChoose a topic related to KitKat chocolate and break-time moments.\nPurpose: To create an informative blog and to connect with relatable break time moments.\nBrand voice: Friendly, Simple English language, Relatable.\nContent length: medium\nTarget audience: college students, young adults and working professionals aged 18–35.\nCreate clear and relevant headings and subheadings.\nFocus on the primary keyword: chocolate break-time snacks.\nInclude relevant secondary keywords such as KitKat chocolate, chocolate snacks and break-time treats.\nSearch Intent: Informational – readers are looking for ideas and information about chocolate snacks and enjoyable break-time moments.\nOutput format:\n1. Blog Title\n2. Primary and Secondary Keywords\n3. Search Intent\n4. Detailed Blog Outline:\n   Organize the content using H1, H2 and H3 headings.\n   Include relevant subtopics under each main heading.\n5. Conclude with suitable call to action.\nMake the outline simple, informative and relevant to KitKat products.\nQuality check:\nBefore presenting the final result, verify that:\nThe KitKat-inspired brand voice is consistent.\nThe primary keyword is used naturally.\nHeadings are relevant and logically organized.\nAll requested output fields are included."
+        }
+      ],
+      "changelog": [
+        {
+          "version": "v4.0",
+          "improvement": "Basic blog outline with title, introduction, headings and conclusion."
+        },
+        {
+          "version": "v4.1",
+          "improvement": "Added target audience, brand voice and SEO keywords."
+        },
+        {
+          "version": "v4.2",
+          "improvement": "Added search intent H1/H2/H3 structure and quality checks."
+        }
+      ]
+    },
+    {
+      "workflow_number": 5,
+      "workflow_name": "customer FAQ Generator",
+      "versions": [
+        {
+          "version": "v5.0",
+          "prompt": "Create a list of 10 frequently asked questions and answers for KitKat chocolate.\nInclude questions related to:\n1. KitKat products\n2. Ingredients\n3. Product availability\n4. Storage\n5. General customer queries\nKeep the answers simple, clear and helpful.\nMake sure the FAQs are relevant to KitKat customers."
+        },
+        {
+          "version": "v5.1",
+          "prompt": "Create a list of 10 frequently asked questions and answers for KitKat chocolate.\nBrand voice: Friendly, Simple English language, Relatable.\nAnswer tone: Friendly & polite.\nAnswer length: 2-3 lines\nTarget audience: college students, young adults and working professionals aged 18–35.\nInclude questions related to:\n1. KitKat products\n2. Ingredients\n3. Product availability\n4. Storage\n5. General customer queries\nKeep the answers simple, clear and helpful.\nMake sure the FAQs are relevant to KitKat customers.\nDo not make promises unless the information is explicitly provided. Don't exaggerate the reasons be concise and human-written."
+        },
+        {
+          "version": "v5.2",
+          "prompt": "Create a list of 10 frequently asked questions and answers for KitKat chocolate.\nBrand voice: Friendly, Simple English language, Relatable.\nAnswer tone: Friendly & polite.\nAnswer length: 2-3 lines\nTarget audience: college students, young adults and working professionals aged 18–35.\nInclude questions related to:\n1. KitKat products\n2. Ingredients\n3. Product availability\n4. Storage\n5. General customer queries\nKeep the answers simple, clear and helpful.\nMake sure the FAQs are relevant to KitKat customers.\nDo not make promises unless the information is explicitly provided. Don't exaggerate the reasons be concise and human-written.\nOutput format:\nPresent the FAQs in a table with these columns:\n1. FAQ Number\n2. Category\n3. Customer Question\n4. Answer\nQuality Check:\nBefore presenting the final FAQs, verify that:\nExactly 10 questions are included.\nAll five FAQ categories are represented.\nAnswers are clear, concise and accurate.\nNo unsupported product information has been invented.\nThe KitKat-inspired brand voice is consistent."
+        }
+      ],
+      "changelog": [
+        {
+          "version": "v5.0",
+          "improvement": "Basic prompt requesting 10 FAQs."
+        },
+        {
+          "version": "v5.1",
+          "improvement": "Added target audience, brand voice, answer tone, length FAQ categories."
+        },
+        {
+          "version": "v5.2",
+          "improvement": "Added structured table output and quality checks."
+        }
+      ]
+    }
+  ]
+}
