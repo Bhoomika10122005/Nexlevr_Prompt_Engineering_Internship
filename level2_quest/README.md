@@ -52,6 +52,20 @@ Improved the original prompt by adding clearer instructions to avoid unsupported
 
 **Tools Used:** ChatGPT, Microsoft Excel and Prompt Engineering.
 
+### Quest 3 – Compare Prompting Techniques
+
+Compared Zero-Shot, Few-Shot, and Step-by-Step prompting techniques by classifying 30 customer reviews into Positive, Negative, and Feature Request categories.
+
+The predictions were evaluated against manually assigned reference labels, and the accuracy of each technique was calculated.
+
+**Accuracy Results:**
+
+| Prompting Technique | Accuracy |
+|---|---:|
+| Zero-Shot | 100% |
+| Few-Shot | 97% |
+| Step-by-Step | 100% |
+
 ## Internship Organization
 
 **Organization:** [@Nexlevr](https://github.com/Nexlevr)  
